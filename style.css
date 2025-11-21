@@ -1,0 +1,175 @@
+body {
+    /* background: linear-gradient(to bottom, #f8b8c4, #f5cfd8); */
+    background-image: url('img/confettiBG.png');
+    font-family:'Lucida Sans', sans-serif;
+  }
+
+  .message-card {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    max-width: 700px; /* wider */
+    margin: 80px auto;
+    padding: 40px;
+  }
+
+  h2, label, p {
+    color: #7a3b48;
+  }
+
+  .form-control, .form-check-input {
+    background-color: #f3b3be;
+    border: none;
+    color: #fff;
+  }
+
+  .form-control::placeholder {
+    color: #fefefe;
+  }
+
+  .btn-pink {
+    background: #f3b3be;
+    color: #fff;
+  }
+
+  .btn-pink:hover {
+    background: #e08ea0;
+  }
+
+  .cupcake-img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  footer {
+    background: #f3b3be;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  footer a {
+    color: #7a3b48;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: 600;
+  }
+
+  footer a.active {
+    text-decoration: underline;
+  }
+
+  
+
+
+
+
+
+  .gift-card {
+    width: 100%;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    cursor: pointer;
+    border-radius: 15px;
+  }
+  
+  .gift-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+  }
+  
+  .qr-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+  }
+  
+  .gift-card:hover .gift-logo {
+    opacity: 0.1;
+  }
+  
+  .gift-card:hover .qr-overlay {
+    opacity: 1;
+  }
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+  .stories-section {
+    background: linear-gradient(to bottom, #f8b8c4, #f5cfd8);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  }
+  
+  .stories-section h2 {
+    color: #7a3b48;
+    font-weight: 700;
+  }
+  
+  .story-box h5 {
+    color: #7a3b48;
+    font-weight: 600;
+  }
+  
+  .story-box p {
+    color: #7a3b48;
+    font-size: 0.95rem;
+  }
+  
+  .story-img {
+    /* background-color: #fff ; */
+    border-radius: 12px;
+    width: 100%;
+    height: 150px;
+    /* box-shadow: 0 2px 5px rgba(0,0,0,0.1); */
+    
+  }
+  
+  footer {
+    background: #f3b3be;
+    text-align: center;
+    padding: 10px 0;
+  }
+  
+  footer a {
+    color: #7a3b48;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: 600;
+  }
+  
+  footer a.active {
+    text-decoration: underline;
+  }
+
+  
+
+
+
+
+
+
+
+
+
+
+
+  

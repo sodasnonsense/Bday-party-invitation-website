@@ -1,0 +1,105 @@
+body {
+  /* background: linear-gradient(to bottom, #f8b8c4, #f5cfd8); */
+  background-image: url('img/confettiBG.png');
+  font-family:'Lucida Sans', sans-serif;
+}
+  
+  /* Page Title */
+  .gallery-title {
+    color: #7a3b48;
+    font-weight: 700;
+  }
+  
+  /* Gallery */
+  .gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+  }
+  
+  .gallery-item img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s ease;
+  }
+  
+  .gallery-item:hover img {
+    transform: scale(1.05);
+  }
+  
+  /* Overlay text */
+  .gallery-item .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(243, 179, 190, 0.9);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    border-radius: 15px;
+  }
+  
+  .gallery-item:hover .overlay {
+    opacity: 1;
+  }
+  
+  .gallery-item .overlay p {
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 0 10px;
+  }
+  
+  /* Footer (same style as other pages) */
+  footer {
+    background: #f3b3be;
+    text-align: center;
+    padding: 10px 0;
+  }
+  
+  footer a {
+    color: #7a3b48;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: 600;
+  }
+  
+  footer a.active {
+    text-decoration: underline;
+  }
+  
+
+  /* Overlay (slide-in from bottom) */
+.gallery-item .overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(243, 179, 190, 0.9);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(100%);
+    opacity: 0;
+    transition: all 0.4s ease;
+    border-radius: 15px;
+  }
+  
+  .gallery-item:hover .overlay {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  
+  .gallery-item .overlay p {
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 0 10px;
+  }
+
+

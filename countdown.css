@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+body{
+    font-family:'Lucida Sans', sans-serif;
+    background-image: url('img/confettiBG.png');
+    background-size: cover;
+}
+
+h2, label, p {
+    color: #7a3b48;
+  }
+
+.countdown-container {
+    text-align: center;
+    margin-top: 30px;
+    color: black;
+  }
+  
+  #countdown {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+  }
+  
+  #countdown div {
+    /* background: rgba(255, 255, 255, 0.15); */
+    background-color: white;
+    padding: 15px 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+  }
+  
+  #countdown span {
+    font-size: 2rem;
+    font-weight: bold;
+    display: block;
+  }
+  
+  #countdown p {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.8;
+
+    
+
+    
+
+  }  footer {
+    background: #f3b3be;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  footer a {
+    color: #7a3b48;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: 600;
+  }
+
+  footer a.active {
+    text-decoration: underline;
+  }
